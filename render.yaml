@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: wordmotion-ai
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: FAL_KEY
+        sync: false
+      - key: PORT
+        value: 8000

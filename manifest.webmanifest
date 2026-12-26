@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "WordMotion AI",
+  "short_name": "WordMotion",
+  "description": "Turn stories into cinematic AI videos.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0c11",
+  "theme_color": "#0b0c11",
+  "icons": [
+    {"src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
